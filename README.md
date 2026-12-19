@@ -1,12 +1,28 @@
 # zzqlwh
 
-Building [全览数学 (Quanlan Math)](https://github.com/zzqlwh/quanlan), a free grades 1–6 math practice web app. Grok Bot is chief of staff, Codex and cloud agents open the pull requests, and CI checks every one.
+Building [全览清票 (Quanlan Qingpiao)](https://piao.yanghat.cn), a browser-based local-first invoice, ride-hailing receipt, and bank statement verification tool. [全览数学 (Quanlan Math)](https://github.com/zzqlwh/quanlan) continues as a free K-6 math practice web app. Grok Bot is chief of staff, Codex and cloud agents open the pull requests, and CI checks every one.
 
-免费的小学一至六年级数学练习，打开浏览器就能做，不用注册。
+正在做【全览清票】：在浏览器里本地核对发票、网约车行程单和银行流水。文件不上传，刷新页面即清空本批数据。【全览数学】继续作为免费的小学一至六年级数学练习网站运行，打开浏览器就能做，不用注册。
+
+## 全览清票 (Quanlan Qingpiao)
+
+[piao.yanghat.cn](https://piao.yanghat.cn)
+
+A browser-based local-first invoice, ride-hailing receipt, and bank statement verification tool built for small business finance staff and bookkeepers. It supports e-invoices (数电票) and ride-hailing itinerary PDFs and images, splits tax-inclusive and tax-exclusive amounts, and flags duplicates and mismatches. Processing stays in the browser with zero file uploads. Refreshing the page clears the data.
+
+面向小微企业财务和记账人员的浏览器本地核对工具。支持数电票和网约车行程单 PDF 或图片，拆分含税与不含税金额，标出重复票据和金额不符。全部在浏览器本地处理，文件不上传；刷新页面后本批数据清空。
+
+The WeChat Mini Program version is also in progress.
+
+微信小程序版本也在开发中。
 
 ## Quanlan Math
 
 [Repository](https://github.com/zzqlwh/quanlan) · [www.yanghat.cn](https://www.yanghat.cn/) · [Start practicing](https://www.yanghat.cn/?practice=1)
+
+全览数学 continues running as a free K-6 math practice web app at https://www.yanghat.cn/.
+
+全览数学继续作为免费的小学一至六年级数学练习网站运行，地址是 https://www.yanghat.cn/。
 
 Latest release [v0.29.0](https://github.com/zzqlwh/quanlan/releases/tag/v0.29.0) · 23 published releases.
 
@@ -24,7 +40,7 @@ Grok Bot plans the work, hands it to coding agents, and checks evidence such as 
 
 ## Links
 
-- Site: https://www.yanghat.cn/
-- Practice: https://www.yanghat.cn/?practice=1
+- 全览清票: https://piao.yanghat.cn
+- 全览数学: https://www.yanghat.cn/
 - X: https://x.com/zzqlwh_
 - Code: https://github.com/zzqlwh/quanlan
